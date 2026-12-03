@@ -51,6 +51,9 @@ Audit.zero_fourth  [propext, Quot.sound, Classical.choice]
 Audit.Attaching.weights  [propext, Quot.sound, Classical.choice]
 Audit.Attaching.pullback_pairings  [propext, Quot.sound, Classical.choice]
 Audit.Attaching.symmetric_extension  [propext, Quot.sound, Classical.choice]
+Audit.FCurveSeparation.mem_keelRelations_iff  [propext, Quot.sound, Classical.choice]
+Audit.FCurveSeparation.class_eq_iff_pairings  [propext, Quot.sound, Classical.choice]
+Audit.FCurveSeparation.symmetric_extension_class  [propext, Quot.sound, Classical.choice]
 Audit.Ascent.midpoint  [propext, Classical.choice, Quot.sound]
 Audit.Ascent.split_preserves  [propext, Quot.sound, Classical.choice]
 Audit.Partitions.merge_induction  [propext, Quot.sound, Classical.choice]
@@ -72,4 +75,4 @@ Audit.TailCorollaries.strict_attaching_tails  [propext, Quot.sound, Classical.ch
 Audit.TailCorollaries.strong_to_symmetric  [propext, Quot.sound, Classical.choice]
 Audit.TailCorollaries.symmetric_through_44  [propext, Quot.sound, Classical.choice]
 Audit.TailCorollaries.corollary_1_5  [propext, Quot.sound, Classical.choice]
-Checked 74 named theorems.
+Checked 77 named theorems.

@@ -3,6 +3,7 @@ import Audit.Design
 import Audit.Example
 import Audit.Pullback
 import Audit.Attaching
+import Audit.FCurveSeparation
 import Audit.Ascent
 import Audit.Partitions
 import Audit.Bridge

@@ -4,7 +4,8 @@ This project formalizes deductions in *Symmetric and non-symmetric F-conjectures
 
 | Paper result | What Lean checks | Source |
 | --- | --- | --- |
-| Theorems 1.1 and 4.2 | Constructs the positive attaching weights and a symmetric F-nef function with the prescribed four-branch pairings. Using the geometric pullback formulas, deduces the equivalence of the symmetric and general genus-zero F-conjectures. | [Weight construction](Audit/Attaching.lean) · [Geometric deduction](Audit/Bridge.lean) |
+| Section 2, F-curve pairings | For any finite set of markings with one marking excluded, the common kernel of the four-part pairings on normalized rational coefficient functions is exactly the span of the singleton and pair Keel relations. | [Kernel and quotient equality](Audit/FCurveSeparation.lean) |
+| Theorems 1.1 and 4.2 | Constructs the positive attaching weights and a symmetric F-nef function whose attaching coefficients give the original class in the rational Keel quotient. Using the geometric pullback formulas, deduces the equivalence of the symmetric and general genus-zero F-conjectures. | [Weight construction](Audit/Attaching.lean) · [Equality in the quotient](Audit/FCurveSeparation.lean) · [Geometric deduction](Audit/Bridge.lean) |
 | Corollary 1.2 | Derives the equivalence with the positive-genus statements from the specified directions of GKM (0.3) and (0.7) and the small stable cases, in characteristic different from two. | [GKM inputs and deduction](Audit/GKM.lean) |
 | Lemmas 5.3 and 5.4 | Proves the cut inequalities and singleton equalities after splitting a repeated part. Proves the effective-boundary criterion in the rational Keel presentation and applies it to attaching coefficients. | [Graph ascent](Audit/GraphTails.lean) · [Effective Boundary Lemma](../n8-replay/lean/keel/EffectiveBoundary.lean) · [Application to attaching coefficients](KeelTailConsequences.lean) |
 | Theorem 1.4 and Corollary 1.5 | Proves the strict-partition bound for general $k$. For $k=8$, imports the certified eight-point theorem and derives the symmetric genus-zero result for 3 through 44 markings and the unpointed result for genera 2 through 44 in characteristic different from two. | [Strict partitions](Audit/Partitions.lean) · [Eight-point geometric interpretation](GeometricEight.lean) · [Corollary 1.5](PaperConclusion.lean) |
@@ -26,7 +27,7 @@ lake build
 lake env lean CheckAxioms.lean
 ```
 
-The last command checks 74 named declarations. It fails if a proof uses an axiom outside `propext`, `Classical.choice`, and `Quot.sound`. Geometric hypotheses are parameters of the theorems. [Core verification transcript](axioms.log)
+The last command checks 77 named declarations. It fails if a proof uses an axiom outside `propext`, `Classical.choice`, and `Quot.sound`. Geometric hypotheses are parameters of the theorems. [Core verification transcript](axioms.log)
 
 ## Reproduce the companion proofs
 
