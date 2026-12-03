@@ -2,7 +2,7 @@
 
 Job 3608536 used the full complementary LP at each covered candidate and strong dead-end pruning with the full marking-permutation action. Job 3616550 tested the surviving frontiers. Across 15,500,971 nonempty frontier representatives, none supports a nonzero effective design, even on a proper subset. The first empty frontier is at size 13.
 
-The public declarations in `Overnight.CertifiedEight` are `cells` (Proposition 6.6 at eight markings), `containment` (the cone inclusion over any ordered field), and `strong_F` (an effective boundary representative for every F-nef rational class in the eight-marking Keel presentation). The finite checks use Lean's native evaluator. [Lean statements](lean/atlasrows/CertifiedEight.lean) · [Axiom transcript](lean/atlasrows/assembly.log)
+The public declarations in `Overnight.CertifiedEight` are `cells` (the eight-marking case of Proposition 6.5 (numbered 6.6 in the previous draft)), `containment` (the cone inclusion over any ordered field), and `strong_F` (an effective boundary representative for every F-nef rational class in the eight-marking Keel presentation). The finite checks use Lean's native evaluator. [Lean statements](lean/atlasrows/CertifiedEight.lean) · [Axiom transcript](lean/atlasrows/assembly.log)
 
 ## Rebuild
 
