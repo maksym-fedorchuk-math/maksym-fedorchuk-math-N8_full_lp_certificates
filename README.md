@@ -4,7 +4,7 @@ Start a fresh run to switch the support or criticality predicate. The launcher d
 
 ## Verified eight-marking replay
 
-The full-LP run with strong dead ends (job 3608536) and the frontier check (job 3616550) are deposited with the Lean proof. The replay checks 15,500,971 nonempty frontier representatives and proves that every F-nef rational class in the eight-marking Keel presentation has an effective boundary representative. [Replay instructions and certificates](n8-replay/README.md) · [Versioned job data](https://github.com/maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates/releases/tag/n8-replay-3608536-v1)
+The full-LP run with strong dead ends (job 3608536) and the frontier check (job 3616550) are deposited with the Lean proof. The replay checks 15,500,971 nonempty frontier representatives and proves that every F-nef rational class in the eight-marking Keel presentation has an effective boundary representative. [Replay instructions and certificates](n8-replay/README.md) · [Versioned job data](https://github.com/maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates/tree/52a8c90e398dcba5e0ec19edeb167e81a9e513a5)
 
 ## Acknowledgment
 

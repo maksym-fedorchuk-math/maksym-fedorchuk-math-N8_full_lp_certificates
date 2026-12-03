@@ -8,16 +8,21 @@ The public declarations in `Overnight.CertifiedEight` are `cells` (Proposition 6
 
 Use little-endian x86-64 Linux with AVX2, an OpenMP-capable C++20 compiler, Bash, Python 3 with NumPy, SciPy and SymPy, and elan. Reserve about 20 GB of scratch space in addition to the Mathlib installation. The project pins Lean 4.19.0 and its Mathlib revision.
 
-From a checkout of the release tag, run these commands. The download contains the 572 original files from job 3608536 and their SHA-256 inventory. The driver verifies these files, the stage counts, the certificates and the final public declarations.
+From a checkout of the release tag, run these commands. The immutable data snapshot contains 16 numbered parts of the original job ZIP. The commands verify the parts, reconstruct the ZIP, and extract the 572 run files and their SHA-256 inventory. The driver verifies these files, the stage counts, the certificates and the final public declarations.
 
 ```sh
 cd n8-replay
 export PATH="$(dirname "$(elan which lean)"):$PATH"
 lake exe cache get
 work=$(mktemp -d "${TMPDIR:-/tmp}/n8-replay.XXXXXXXX")
-curl -fL --retry 3 -o "$work/Section6-job3608536-data.zip" \
-  https://github.com/maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates/releases/download/n8-replay-3608536-v1/Section6-job3608536-data.zip
-(cd "$work" && sha256sum -c "$OLDPWD/job-data.sha256")
+proof_dir="$PWD"
+mkdir "$work/parts"
+curl -fL --retry 3 -o "$work/data-parts.tar.gz" \
+  https://github.com/maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates/archive/52a8c90e398dcba5e0ec19edeb167e81a9e513a5.tar.gz
+tar -xzf "$work/data-parts.tar.gz" -C "$work/parts" --strip-components=1
+(cd "$work/parts" && sha256sum -c parts.sha256)
+cat "$work"/parts/parts/Section6-job3608536-data.zip.* > "$work/Section6-job3608536-data.zip"
+(cd "$work" && sha256sum -c "$proof_dir/job-data.sha256")
 unzip -q "$work/Section6-job3608536-data.zip" -d "$work/data"
 bash rebuild-eight.sh "$work/data/run" "$PWD" "$work/build"
 ```
