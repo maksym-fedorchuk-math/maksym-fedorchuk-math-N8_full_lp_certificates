@@ -1,0 +1,14 @@
+Validated all 119 initial extensions.
+wall 0.37 seconds
+Validated waves at parent size 1, rows [0,3), dead=0, live=3.
+wall 0.19 seconds
+Validated waves at parent size 2, rows [0,14), dead=0, live=14.
+wall 0.21 seconds
+Validated waves at parent size 3, rows [0,93), dead=0, live=93.
+wall 0.36 seconds
+Validated waves at parent size 4, rows [0,835), dead=0, live=835.
+wall 0.23 seconds
+Validated waves at parent size 5, rows [0,9121), dead=0, live=9121.
+wall 0.68 seconds
+Validated waves at parent size 6, rows [0,109660), dead=12, live=109648.
+wall 2.98 seconds

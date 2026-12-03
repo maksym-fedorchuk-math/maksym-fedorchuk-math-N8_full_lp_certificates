@@ -1,0 +1,3 @@
+'Overnight.CertifiedEight.cells' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.containment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

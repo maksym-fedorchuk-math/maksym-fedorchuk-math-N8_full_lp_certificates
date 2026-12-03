@@ -1,0 +1,2 @@
+'N8Audit.accepted_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.stage_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

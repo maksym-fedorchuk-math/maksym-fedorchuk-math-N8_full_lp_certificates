@@ -1,0 +1,33 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking PositiveTrace
+'Overnight.PositiveTrace.critical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.PositiveTrace.cone_containment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking PositivePrimal
+'Overnight.PositiveTrace.rational_effectivity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking EntryMeaning
+'Overnight.AtlasRows.Assembly.critical_of_hits' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking IndexAssembly
+'Overnight.AtlasRows.Assembly.rational_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking BindingLogic
+'Overnight.AtlasRows.Binding.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking JobEvidence
+'Overnight.AtlasRows.evidence_of_checks' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking WaveReduction
+'Overnight.AtlasRows.recorded_of_waves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.quotient_of_wave_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking CertifiedEight
+'Overnight.CertifiedEight.cells' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.containment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

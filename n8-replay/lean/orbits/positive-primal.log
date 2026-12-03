@@ -1,0 +1,4 @@
+'Overnight.PositiveTrace.rational_effectivity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'Overnight.AtlasRows.archived_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.AtlasRows.no_support_at' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.card_cellAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

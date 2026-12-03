@@ -1,0 +1,1 @@
+'N8Audit.DeadArchive.batch_vectors' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

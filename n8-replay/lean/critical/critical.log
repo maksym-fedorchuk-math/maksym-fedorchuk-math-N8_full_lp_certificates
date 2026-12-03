@@ -1,0 +1,17 @@
+'Overnight.CriticalArchive.dense_eq_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.CriticalArchive.all_archived_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.all_archived_critical_run' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.critical_of_contains' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.run_critical_of_contains' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

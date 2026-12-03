@@ -1,0 +1,2 @@
+'KeelBalance.EffectiveBoundary.class_eq_iff_cut_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.effective_iff_cut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

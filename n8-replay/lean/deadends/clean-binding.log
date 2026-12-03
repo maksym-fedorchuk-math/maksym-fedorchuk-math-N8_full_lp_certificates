@@ -1,0 +1,54 @@
+PackedMask.lean: proved in 1.6s
+DeadBinding.lean: proved in 1.2s
+DeadRawScan.lean: proved in 0.5s
+DeadRawSound.lean: proved in 2.0s
+EmptyDeathStages.lean: proved in 4.1s
+BindingChunk000.lean: proved in 2.5s
+BindingChunk001.lean: proved in 2.8s
+BindingChunk003.lean: proved in 3.0s
+BindingChunk002.lean: proved in 3.2s
+BindingChunk004.lean: proved in 2.3s
+BindingChunk005.lean: proved in 3.1s
+BindingChunk006.lean: proved in 2.5s
+BindingChunk007.lean: proved in 2.9s
+BindingChunk008.lean: proved in 2.4s
+BindingChunk009.lean: proved in 3.0s
+BindingChunk010.lean: proved in 2.7s
+BindingChunk011.lean: proved in 1.9s
+BindingChunk012.lean: proved in 2.7s
+BindingChunk013.lean: proved in 2.1s
+BindingChunk015.lean: proved in 2.1s
+BindingChunk014.lean: proved in 2.8s
+BindingChunk016.lean: proved in 2.3s
+BindingChunk017.lean: proved in 3.2s
+BindingChunk018.lean: proved in 2.5s
+BindingChunk019.lean: proved in 1.9s
+BindingChunk020.lean: proved in 1.9s
+BindingChunk021.lean: proved in 1.8s
+BindingChunk022.lean: proved in 2.2s
+BindingChunk023.lean: proved in 2.3s
+BindingChunk024.lean: proved in 1.9s
+BindingChunk025.lean: proved in 1.8s
+BindingChunk026.lean: proved in 2.0s
+BindingChunk027.lean: proved in 1.8s
+BindingChunk028.lean: proved in 2.6s
+BindingChunk029.lean: proved in 2.1s
+BindingChunk031.lean: proved in 1.9s
+BindingChunk030.lean: proved in 2.0s
+BindingChunk032.lean: proved in 1.9s
+BindingChunk033.lean: proved in 1.9s
+BindingChunk034.lean: proved in 2.7s
+BindingChunk035.lean: proved in 2.7s
+BindingChunk037.lean: proved in 1.4s
+BindingChunk036.lean: proved in 1.7s
+BindingChunk038.lean: proved in 1.8s
+BindingChunk039.lean: proved in 1.8s
+BindingChunk040.lean: proved in 1.7s
+DeadAtlasRows.lean: proved in 5.5s
+'Overnight.AtlasRows.original_dead_record' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.separatorAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+DeadConsequences.lean: proved in 1.6s
+'Overnight.AtlasRows.archived_deadend_excludes_exact_support' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

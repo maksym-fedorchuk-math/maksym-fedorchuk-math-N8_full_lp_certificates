@@ -1,0 +1,8 @@
+Thu Dec  3 05:01:54 UTC 2026
+'N8Audit.DeadArchive.every_record_separates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.AtlasRows.original_dead_record' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.separatorAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.DeadArchive.separates_relabelled' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

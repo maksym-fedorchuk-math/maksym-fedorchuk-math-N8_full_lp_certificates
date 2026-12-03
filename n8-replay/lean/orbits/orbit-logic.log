@@ -1,0 +1,4 @@
+'OrbitAtlas.child_iff_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitAtlas.stabilizer_lookup' depends on axioms: [propext, Quot.sound]
+'OrbitAtlas.pointedEquiv' depends on axioms: [propext, Quot.sound]
+'OrbitAtlas.stabilizerEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

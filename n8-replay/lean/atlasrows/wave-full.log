@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+WaveLevels.lean verified all twelve stageWave propositions, for parent sizes 1 through 12.
+Finite scan wall 15m50.565s; user 9m57.233s; system 0m5.666s.
+Both WaveLevels.lean and CertifiedWaves.lean exited successfully.
+'Overnight.AtlasRows.wave_case' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.death_bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.seed_tags' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

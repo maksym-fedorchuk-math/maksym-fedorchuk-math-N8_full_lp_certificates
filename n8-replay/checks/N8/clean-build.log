@@ -1,0 +1,1396 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+572 archived files matched the audit SHA-256 inventory (908826080 bytes).
+size covered critical dead frontier with_design pair_cover_mod2_checked
+1 3 0 0 3 0 0
+2 14 0 0 14 0 0
+3 98 5 0 93 0 0
+4 842 7 0 835 0 0
+5 9133 12 0 9121 0 0
+6 109715 55 0 109660 0 0
+7 1297834 225 12 1297444 0 13
+8 13982998 733 343 13973757 0 1383
+9 130677650 2839 13900790 109166 0 872
+10 127799 41 107481 790 0 131
+11 271 9 547 74 0 19
+12 15 1 5 14 0 8
+13 2 2 14 0 0 0
+Total 146206374 3929 14009192 15500971 0 2426
+All 65 numerical stage entries and all 5 total entries agree.
+Manuscript SHA256 8d555e8242b0c48c923f2bf31ed2afa4b5b989facf4122345745f3905e3efcc4
+Cluster transcript SHA256 0763b40b821a056e11d90c24dcd028171be93acd1b4b7947d9dbe88b0032b49f
+Input inventory SHA256 0538a127c515b489aac076dfd0f7c032536de02cbef61256c268d92574e8ae41
+Matched run geometry hashes, 119 partition indices, 1701 signed rows, 20 pair equations and 148 source hashes.
+Full complementary LP; anchored support; cyclic shortcut and preliminary rank rejection off.
+size  full_LP_calls  critical_witnesses  dead_parents  frontier
+1 3 0 0 3
+2 14 0 0 14
+3 98 5 0 93
+4 842 7 0 835
+5 9133 12 0 9121
+6 109715 55 0 109660
+7 1297834 225 12 1297444
+8 13982998 733 343 13973757
+9 130677650 2839 13900790 109166
+10 127799 41 107481 790
+11 271 9 547 74
+12 15 1 5 14
+13 2 2 14 0
+Totals: 146206374 recorded covered calls, 3929 exact critical witnesses, 14009192 recorded dead parents, 15500971 frontier entries.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+checked FrontierSemantics.lean
+'N8Audit.mass_pos' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.effective_covers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.separator_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked ArchivedCells.lean
+'N8Audit.accepted_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.stage_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked FrontierChunk000.lean
+checked FrontierChunk001.lean
+checked FrontierChunk002.lean
+checked FrontierChunk003.lean
+checked FrontierChunk004.lean
+checked FrontierChunk005.lean
+checked FrontierChunk006.lean
+checked FrontierChunk007.lean
+checked FrontierChunk008.lean
+checked FrontierChunk009.lean
+checked FrontierChunk010.lean
+checked FrontierChunk011.lean
+checked FrontierChunk012.lean
+checked FrontierChunk013.lean
+checked FrontierChunk014.lean
+checked FrontierChunk015.lean
+checked FrontierChunk016.lean
+checked FrontierChunk017.lean
+checked FrontierChunk018.lean
+checked FrontierChunk019.lean
+checked FrontierChunk020.lean
+checked FrontierChunk021.lean
+checked FrontierChunk022.lean
+checked FrontierChunk023.lean
+checked FrontierChunk024.lean
+checked FrontierChunk025.lean
+checked FrontierChunk026.lean
+checked FrontierChunk027.lean
+checked FrontierChunk028.lean
+checked FrontierChunk029.lean
+checked FrontierChunk030.lean
+checked FrontierChunk031.lean
+checked FrontierChunk032.lean
+checked FrontierChunk033.lean
+checked FrontierChunk034.lean
+checked FrontierChunk035.lean
+checked FrontierChunk036.lean
+checked FrontierChunk037.lean
+checked FrontierChunk038.lean
+checked FrontierChunk039.lean
+checked FrontierChunk040.lean
+checked FrontierChunk041.lean
+checked FrontierChunk042.lean
+checked FrontierChunk043.lean
+checked FrontierChunk044.lean
+checked FrontierChunk045.lean
+checked FrontierChunk046.lean
+checked FrontierChunk047.lean
+checked FrontierChunk048.lean
+checked FrontierChunk049.lean
+checked CertifiedFrontiers.lean
+'N8Audit.no_design_on_archived_frontiers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked RealWaves.lean
+'N8Audit.sepOn_of_job_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.anchor_separator_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.cells_critical_or_empty' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked FrontierSeparators.lean
+'N8Audit.known_design_controls' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.integral_separators_all_frontiers' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking FiniteOpt
+'Overnight.Polyhedron.farkas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Polyhedron.finite_lp_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Counterexample
+'Overnight.Cone.noncritical_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.containment_of_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExtremeRay
+'Overnight.Cone.multiple_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.counterexample_extremal_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Alternatives
+'Overnight.Cone.critical_iff_no_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Separator
+'Overnight.Cone.separator_of_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PaperStep
+'Overnight.Cone.four_branches_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.normalized_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.complementary_iff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalizedSlice
+'Overnight.Cone.slice_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.extremal_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.manuscript_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking N8Geometry
+'Overnight.N8Geometry.order_exhausts' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.N8Geometry.contains_of_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking N8Conclusion
+'Overnight.N8Geometry.eight_marking_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking PartitionRelabel
+'N8Audit.PartitionRelabel.exists_relabel' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking SupportRelabel
+'N8Audit.PartitionRelabel.supports_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArchivedOrbit
+'N8Audit.represented_of_relabelling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AnchorRelabel
+'N8Audit.PartitionRelabel.sepOn_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurveRelabel
+'N8Audit.PartitionRelabel.exists_Frelabel' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.PartitionRelabel.critical_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.PartitionRelabel.atlas_root' depends on axioms: [propext, Lean.ofReduceBool]
+Checking AtlasTransfer
+'N8Audit.PartitionRelabel.atlas_represented' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.atlas_critical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking AtlasSoundness
+'N8Audit.PartitionRelabel.atlas_actions_sound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking AtlasComplete
+'N8Audit.PartitionRelabel.raw_orbit_iff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.PartitionRelabel.raw_atlas_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.atlas_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.represented_of_raw_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.raw_atlas_design_and_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking AtlasBijection
+'N8Audit.PartitionRelabel.atlas_inverse_index' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.dense_eq_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.CriticalArchive.all_archived_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.all_archived_critical_run' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.critical_of_contains' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.CriticalArchive.run_critical_of_contains' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking KeelBalance
+'KeelBalance.balanced_iff_keel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.reroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.qFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.properCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.balanced_iff_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.all_pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.q_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.unique_cotangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.unit_on_four_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KeelMoves
+'KeelBalance.rootShift_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.pairDifference_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.sum_of_moves' depends on axioms: [propext, Quot.sound]
+Checking EffectiveBoundary
+'KeelBalance.EffectiveBoundary.class_eq_iff_cut_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.effective_iff_cut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryCuts
+'KeelBalance.EffectiveBoundary.flow_eq_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.effective_iff_graph_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.rooted_effective_iff_graph_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking RationalFeasibility
+'RationalFeasibility.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalFeasibility.rational_conic_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrimalEffectivity
+'Overnight.Cone.boundary_representative_of_containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.N8Geometry.eight_marking_rational_effectivity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking N8Picard
+'Overnight.N8Geometry.eight_marking_effective_class' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.N8Geometry.rational_strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.archived_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.AtlasRows.no_support_at' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.card_cellAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.indexed_iff_archived' depends on axioms: [propext, Classical.choice, Quot.sound]
+{"parent_size":0,"parents":1,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":1,"parents":3,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":2,"parents":14,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":3,"parents":93,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":4,"parents":835,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":5,"parents":9121,"dead":0,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":6,"parents":109660,"dead":12,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":4,"childless_dead":0,"positive":0},{"wave":2,"dead":8,"childless_dead":0,"positive":0},{"wave":3,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":7,"parents":1297444,"dead":343,"positive":0,"childless_dead":0,"waves":[{"wave":1,"dead":83,"childless_dead":0,"positive":0},{"wave":2,"dead":80,"childless_dead":0,"positive":0},{"wave":3,"dead":63,"childless_dead":0,"positive":0},{"wave":4,"dead":30,"childless_dead":0,"positive":0},{"wave":5,"dead":4,"childless_dead":0,"positive":0},{"wave":6,"dead":12,"childless_dead":0,"positive":0},{"wave":7,"dead":22,"childless_dead":0,"positive":0},{"wave":8,"dead":4,"childless_dead":0,"positive":0},{"wave":9,"dead":5,"childless_dead":0,"positive":0},{"wave":10,"dead":23,"childless_dead":0,"positive":0},{"wave":11,"dead":16,"childless_dead":0,"positive":0},{"wave":12,"dead":1,"childless_dead":0,"positive":0},{"wave":13,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":8,"parents":13973757,"dead":13900790,"positive":0,"childless_dead":22343,"waves":[{"wave":1,"dead":8242,"childless_dead":0,"positive":0},{"wave":2,"dead":24610,"childless_dead":0,"positive":0},{"wave":3,"dead":62116,"childless_dead":0,"positive":0},{"wave":4,"dead":135682,"childless_dead":0,"positive":0},{"wave":5,"dead":289651,"childless_dead":0,"positive":0},{"wave":6,"dead":695267,"childless_dead":3,"positive":0},{"wave":7,"dead":1550118,"childless_dead":6,"positive":0},{"wave":8,"dead":2470662,"childless_dead":24,"positive":0},{"wave":9,"dead":2610258,"childless_dead":189,"positive":0},{"wave":10,"dead":2110915,"childless_dead":739,"positive":0},{"wave":11,"dead":1548176,"childless_dead":1782,"positive":0},{"wave":12,"dead":1049721,"childless_dead":3447,"positive":0},{"wave":13,"dead":612309,"childless_dead":5241,"positive":0},{"wave":14,"dead":301070,"childless_dead":5037,"positive":0},{"wave":15,"dead":147610,"childless_dead":2875,"positive":0},{"wave":16,"dead":81403,"childless_dead":1344,"positive":0},{"wave":17,"dead":44037,"childless_dead":450,"positive":0},{"wave":18,"dead":28882,"childless_dead":158,"positive":0},{"wave":19,"dead":23468,"childless_dead":123,"positive":0},{"wave":20,"dead":14456,"childless_dead":114,"positive":0},{"wave":21,"dead":10702,"childless_dead":111,"positive":0},{"wave":22,"dead":12126,"childless_dead":74,"positive":0},{"wave":23,"dead":10860,"childless_dead":57,"positive":0},{"wave":24,"dead":7400,"childless_dead":62,"positive":0},{"wave":25,"dead":7029,"childless_dead":38,"positive":0},{"wave":26,"dead":10701,"childless_dead":26,"positive":0},{"wave":27,"dead":8398,"childless_dead":71,"positive":0},{"wave":28,"dead":5339,"childless_dead":60,"positive":0},{"wave":29,"dead":6774,"childless_dead":38,"positive":0},{"wave":30,"dead":6011,"childless_dead":85,"positive":0},{"wave":31,"dead":4953,"childless_dead":110,"positive":0},{"wave":32,"dead":1623,"childless_dead":52,"positive":0},{"wave":33,"dead":193,"childless_dead":24,"positive":0},{"wave":34,"dead":25,"childless_dead":3,"positive":0},{"wave":35,"dead":3,"childless_dead":0,"positive":0},{"wave":36,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":9,"parents":109166,"dead":107481,"positive":0,"childless_dead":5645,"waves":[{"wave":1,"dead":165,"childless_dead":6,"positive":0},{"wave":2,"dead":2573,"childless_dead":1,"positive":0},{"wave":3,"dead":15995,"childless_dead":49,"positive":0},{"wave":4,"dead":37380,"childless_dead":377,"positive":0},{"wave":5,"dead":34370,"childless_dead":2010,"positive":0},{"wave":6,"dead":14391,"childless_dead":2406,"positive":0},{"wave":7,"dead":2430,"childless_dead":672,"positive":0},{"wave":8,"dead":177,"childless_dead":124,"positive":0},{"wave":9,"dead":0,"childless_dead":0,"positive":0}]}
+{"parent_size":10,"parents":790,"dead":547,"positive":0,"childless_dead":118,"waves":[{"wave":1,"dead":46,"childless_dead":5,"positive":0},{"wave":2,"dead":251,"childless_dead":31,"positive":0},{"wave":3,"dead":212,"childless_dead":44,"positive":0},{"wave":4,"dead":38,"childless_dead":38,"positive":0}]}
+{"parent_size":11,"parents":74,"dead":5,"positive":0,"childless_dead":5,"waves":[{"wave":1,"dead":5,"childless_dead":5,"positive":0}]}
+{"parent_size":12,"parents":14,"dead":14,"positive":0,"childless_dead":14,"waves":[{"wave":1,"dead":14,"childless_dead":14,"positive":0}]}
+{"totals":{"dead":14009192,"childless_dead":28125,"positive":0}}
+In file included from export_hints.cpp:4:
+orbit_search.cpp: In function ‘int previous_replay_main(int, char**)’:
+orbit_search.cpp:299:1: warning: control reaches end of non-void function [-Wreturn-type]
+  299 | }
+      | ^
+level 1: 3 frontier, 0 critical; hints exported
+level 2: 14 frontier, 0 critical; hints exported
+level 3: 93 frontier, 5 critical; hints exported
+level 4: 835 frontier, 7 critical; hints exported
+level 5: 9121 frontier, 12 critical; hints exported
+level 6: 109660 frontier, 55 critical; hints exported
+level 7: 1297444 frontier, 225 critical; hints exported
+level 8: 13973757 frontier, 733 critical; hints exported
+level 9: 109166 frontier, 2839 critical; hints exported
+level 10: 790 frontier, 41 critical; hints exported
+level 11: 74 frontier, 9 critical; hints exported
+level 12: 14 frontier, 1 critical; hints exported
+level 13: 0 frontier, 2 critical; hints exported
+Seeding at 1
+Registering at 1
+Validating criticals at 1
+Registering at 1
+Validated 3 frontier and 0 critical orbits at size 1, including all frontier stabilizers.
+wall 0.24 seconds
+Seeding at 2
+Registering at 2
+Validating criticals at 2
+Registering at 2
+Validated 14 frontier and 0 critical orbits at size 2, including all frontier stabilizers.
+wall 0.20 seconds
+Seeding at 3
+Registering at 3
+Validating criticals at 3
+Registering at 3
+Validated 93 frontier and 5 critical orbits at size 3, including all frontier stabilizers.
+wall 0.19 seconds
+Seeding at 4
+Registering at 4
+Validating criticals at 4
+Registering at 4
+Validated 835 frontier and 7 critical orbits at size 4, including all frontier stabilizers.
+wall 0.24 seconds
+Seeding at 5
+Registering at 5
+Validating criticals at 5
+Registering at 5
+Validated 9121 frontier and 12 critical orbits at size 5, including all frontier stabilizers.
+wall 0.25 seconds
+Seeding at 6
+Registering at 6
+Validating criticals at 6
+Registering at 6
+Validated 109660 frontier and 55 critical orbits at size 6, including all frontier stabilizers.
+wall 0.70 seconds
+Seeding at 7
+Registering at 7
+Validating criticals at 7
+Registering at 7
+Validated 1297444 frontier and 225 critical orbits at size 7, including all frontier stabilizers.
+wall 6.30 seconds
+Seeding at 8
+Registering at 8
+Validating criticals at 8
+Registering at 8
+Validated 13973757 frontier and 733 critical orbits at size 8, including all frontier stabilizers.
+wall 75.03 seconds
+Seeding at 9
+Registering at 9
+Validating criticals at 9
+Registering at 9
+Validated 109166 frontier and 2839 critical orbits at size 9, including all frontier stabilizers.
+wall 23.93 seconds
+Seeding at 10
+Registering at 10
+Validating criticals at 10
+Registering at 10
+Validated 790 frontier and 41 critical orbits at size 10, including all frontier stabilizers.
+wall 0.36 seconds
+Seeding at 11
+Registering at 11
+Validating criticals at 11
+Registering at 11
+Validated 74 frontier and 9 critical orbits at size 11, including all frontier stabilizers.
+wall 0.26 seconds
+Seeding at 12
+Registering at 12
+Validating criticals at 12
+Registering at 12
+Validated 14 frontier and 1 critical orbits at size 12, including all frontier stabilizers.
+wall 0.20 seconds
+Seeding at 13
+Registering at 13
+Validating criticals at 13
+Registering at 13
+Validated 0 frontier and 2 critical orbits at size 13, including all frontier stabilizers.
+wall 0.20 seconds
+Validated all 119 initial extensions.
+wall 0.19 seconds
+Validated waves at parent size 1, rows [0,3), dead=0, live=3.
+wall 0.20 seconds
+Validated waves at parent size 2, rows [0,14), dead=0, live=14.
+wall 0.20 seconds
+Validated waves at parent size 3, rows [0,93), dead=0, live=93.
+wall 0.20 seconds
+Validated waves at parent size 4, rows [0,835), dead=0, live=835.
+wall 0.22 seconds
+Validated waves at parent size 5, rows [0,9121), dead=0, live=9121.
+wall 0.37 seconds
+Validated waves at parent size 6, rows [0,109660), dead=12, live=109648.
+wall 2.48 seconds
+Validated waves at parent size 7, rows [0,1297444), dead=343, live=1297101.
+wall 29.97 seconds
+Validated waves at parent size 8, rows [0,13973757), dead=13900790, live=72967.
+wall 226.45 seconds
+Validated waves at parent size 9, rows [0,109166), dead=107481, live=1685.
+wall 4.94 seconds
+Validated waves at parent size 10, rows [0,790), dead=547, live=243.
+wall 0.23 seconds
+Validated waves at parent size 11, rows [0,74), dead=5, live=69.
+wall 0.19 seconds
+Validated waves at parent size 12, rows [0,14), dead=14, live=0.
+wall 0.19 seconds
+Bad first chart -> rejected
+Invalid or duplicate stabilizer element -> rejected
+Recorded extra is a member or a critical child -> rejected
+In file included from export_slots.cpp:4:
+../orbits/orbit_search.cpp: In function ‘int generate_original_hints(int, char**)’:
+../orbits/orbit_search.cpp:299:1: warning: control reaches end of non-void function [-Wreturn-type]
+  299 | }
+      | ^
+In file included from /usr/include/c++/14/bits/stl_pair.h:61,
+                 from /usr/include/c++/14/bits/stl_algobase.h:64,
+                 from /usr/include/c++/14/algorithm:60,
+                 from ../orbits/orbit_search.cpp:3:
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 16 bytes into a region of size 7 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [1, 2] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 7] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 6] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 5] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 4] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 3] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:236:11: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  236 |       __b = _GLIBCXX_MOVE(__tmp);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset 9223372036854775800 into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [1, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [1, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [1, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [2, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [3, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [4, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [5, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [6, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [7, 8] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset 8 into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [9, 26] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [10, 27] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [11, 28] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [12, 29] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [13, 30] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [14, 31] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+In function ‘constexpr std::_Require<std::__not_<std::__is_tuple_like<_Tp> >, std::is_move_constructible<_Tp>, std::is_move_assignable<_Tp> > std::swap(_Tp&, _Tp&) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr void std::iter_swap(_ForwardIterator1, _ForwardIterator2) [with _ForwardIterator1 = unsigned char*; _ForwardIterator2 = unsigned char*]’ at /usr/include/c++/14/bits/stl_algobase.h:185:11,
+    inlined from ‘constexpr void std::__reverse(_RandomAccessIterator, _RandomAccessIterator, random_access_iterator_tag) [with _RandomAccessIterator = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:1062:18,
+    inlined from ‘constexpr bool std::__next_permutation(_BidirectionalIterator, _BidirectionalIterator, _Compare) [with _BidirectionalIterator = unsigned char*; _Compare = __gnu_cxx::__ops::_Iter_less_iter]’ at /usr/include/c++/14/bits/stl_algo.h:2911:22,
+    inlined from ‘constexpr bool std::next_permutation(_BIter, _BIter) [with _BIter = unsigned char*]’ at /usr/include/c++/14/bits/stl_algo.h:2951:2,
+    inlined from ‘int main(int, char**)’ at export_slots.cpp:45:55:
+/usr/include/c++/14/bits/move.h:235:11: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  235 |       __a = _GLIBCXX_MOVE(__b);
+      |           ^
+export_slots.cpp: In function ‘int main(int, char**)’:
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+   44 |     geometry(); array<Byte,8> perm{0,1,2,3,4,5,6,7}; int gnum=0;
+      |                               ^~~~
+export_slots.cpp:44:31: note: at offset [21, 38] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [21, 38] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [15, 32] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [21, 38] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [20, 37] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [19, 36] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [18, 35] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [17, 34] into destination object ‘perm’ of size 8
+export_slots.cpp:44:31: note: at offset [16, 33] into destination object ‘perm’ of size 8
+parent 0, 119 attributed slots
+parent 1, 354 attributed slots
+parent 2, 1638 attributed slots
+parent 3, 10614 attributed slots
+parent 4, 92424 attributed slots
+parent 5, 970301 attributed slots
+parent 6, 11092433 attributed slots
+parent 7, 123292117 attributed slots
+parent 8, 1063527 attributed slots
+parent 9, 8109 attributed slots
+parent 10, 765 attributed slots
+parent 11, 143 attributed slots
+parent 12, 14 attributed slots
+50 pages; 189 encoded arrays
+GradeCore
+GradeChunk000
+GradeChunk001
+GradeChunk002
+GradeChunk003
+GradeChunk004
+GradeChunk005
+GradeChunk006
+GradeChunk007
+GradeChunk008
+GradeChunk009
+GradeChunk010
+GradeChunk011
+GradeChunk012
+GradeChunk013
+GradeChunk014
+GradeChunk015
+GradeChunk016
+GradeChunk017
+GradeChunk018
+GradeChunk019
+GradeChunk020
+GradeChunk021
+GradeChunk022
+GradeChunk023
+GradeChunk024
+GradeChunk025
+GradeChunk026
+GradeChunk027
+GradeChunk028
+GradeChunk029
+GradeChunk030
+GradeChunk031
+GradeChunk032
+GradeChunk033
+GradeChunk034
+GradeChunk035
+GradeChunk036
+GradeChunk037
+GradeChunk038
+GradeChunk039
+GradeChunk040
+GradeChunk041
+GradeChunk042
+GradeChunk043
+GradeChunk044
+GradeChunk045
+GradeChunk046
+GradeChunk047
+GradeChunk048
+GradeChunk049
+GradeDB
+SlotGrades
+Embedded Facets000
+Embedded Facets001
+Embedded Facets002
+Embedded Facets003
+Embedded Facets004
+Embedded Facets005
+Embedded Facets006
+Embedded Facets007
+Embedded Facets008
+Embedded Facets009
+Embedded Facets010
+Embedded Facets011
+Embedded Facets012
+Embedded Facets013
+Embedded Facets014
+Embedded Facets015
+Embedded Facets016
+Embedded Facets017
+Embedded Facets018
+Embedded Facets019
+Embedded Facets020
+Embedded Facets021
+Embedded Facets022
+Embedded Facets023
+Embedded Facets024
+Embedded Facets025
+Embedded Facets026
+Embedded Facets027
+Embedded Facets028
+Embedded Facets029
+Embedded Facets030
+Embedded Facets031
+Embedded Facets032
+Embedded Facets033
+Embedded Facets034
+Embedded Facets035
+Embedded Facets036
+Embedded Facets037
+Embedded Facets038
+Embedded Facets039
+Embedded Facets040
+Embedded Facets041
+Embedded Facets042
+Embedded Facets043
+Embedded Facets044
+Embedded Facets045
+Embedded Facets046
+Embedded Facets047
+Embedded Facets048
+Embedded Facets049
+Compiled FacetLookupData
+'Overnight.AtlasRows.grade01' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade02' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade03' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade04' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade05' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade06' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade07' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade08' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade09' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade10' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade11' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade12' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.grade13' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.chart_negative_controls' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.facet_row_OK' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.facet_binding' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+WaveData verified in 1.5s
+WaveChecks verified in 3.2s
+WaveLevels verified in 403.2s
+'Overnight.AtlasRows.wave_case' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.death_bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.seed_tags' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+CertifiedWaves verified in 4.9s
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking SlotWord
+Checking SlotBits
+Checking PositiveEncoding
+Checking PositiveSlotCore
+Checking PositiveSlotCheck
+Checking SlotRuntime
+size 0 parents 1 positive slots 119
+size 1 parents 3 positive slots 354
+size 2 parents 14 positive slots 1,638
+size 3 parents 93 positive slots 10,614
+size 4 parents 835 positive slots 92,424
+size 5 parents 9,121 positive slots 970,301
+size 6 parents 109,660 positive slots 11,092,433
+size 7 parents 1,297,444 positive slots 123,292,117
+size 8 parents 13,973,757 positive slots 1,063,527
+size 9 parents 109,166 positive slots 8,109
+size 10 parents 790 positive slots 765
+size 11 parents 74 positive slots 143
+size 12 parents 14 positive slots 14
+PosPage000 119 positive slots in 0.26s
+PosPage001 354 positive slots in 0.26s
+PosPage002 1,638 positive slots in 0.24s
+PosPage003 10,614 positive slots in 0.23s
+PosPage004 92,424 positive slots in 0.23s
+PosPage005 970,301 positive slots in 0.28s
+PosPage006 4,002,944 positive slots in 0.56s
+PosPage007 4,061,521 positive slots in 0.60s
+PosPage008 3,027,968 positive slots in 0.40s
+PosPage009 1,593,394 positive slots in 0.26s
+PosPage010 1,568,222 positive slots in 0.40s
+PosPage011 1,554,048 positive slots in 0.30s
+PosPage012 1,555,146 positive slots in 0.33s
+PosPage013 1,484,214 positive slots in 0.30s
+PosPage014 1,488,578 positive slots in 0.32s
+PosPage015 1,505,994 positive slots in 0.31s
+PosPage016 1,493,460 positive slots in 0.32s
+PosPage017 1,500,788 positive slots in 0.31s
+PosPage018 1,508,335 positive slots in 0.31s
+PosPage019 1,500,802 positive slots in 0.32s
+PosPage020 1,505,883 positive slots in 0.36s
+PosPage021 1,507,590 positive slots in 0.31s
+PosPage022 1,509,535 positive slots in 0.31s
+PosPage023 1,556,586 positive slots in 0.34s
+PosPage024 1,555,161 positive slots in 0.41s
+PosPage025 1,557,074 positive slots in 0.34s
+PosPage026 1,547,497 positive slots in 0.33s
+PosPage027 1,539,107 positive slots in 0.32s
+PosPage028 1,521,305 positive slots in 0.34s
+PosPage029 1,574,774 positive slots in 0.33s
+PosPage030 1,567,726 positive slots in 0.32s
+PosPage031 1,556,645 positive slots in 0.31s
+PosPage032 1,572,050 positive slots in 0.28s
+PosPage033 1,526,722 positive slots in 0.26s
+PosPage034 1,576,459 positive slots in 0.33s
+PosPage035 1,531,937 positive slots in 0.32s
+PosPage036 1,519,646 positive slots in 0.34s
+PosPage037 1,524,157 positive slots in 0.31s
+PosPage038 1,578,175 positive slots in 0.34s
+PosPage039 1,567,767 positive slots in 0.32s
+PosPage040 1,569,718 positive slots in 0.30s
+PosPage041 1,588,381 positive slots in 0.32s
+PosPage042 1,563,052 positive slots in 0.30s
+PosPage043 1,523,480 positive slots in 0.34s
+PosPage044 1,538,454 positive slots in 0.30s
+PosPage045 1,559,729 positive slots in 0.97s
+PosPage046 1,553,370 positive slots in 0.28s
+PosPage047 1,545,845 positive slots in 0.30s
+PosPage048 1,575,101 positive slots in 0.36s
+PosPage049 1,576,993 positive slots in 0.47s
+PosPage050 1,584,091 positive slots in 0.30s
+PosPage051 1,559,817 positive slots in 1.16s
+PosPage052 1,528,623 positive slots in 1.08s
+PosPage053 1,543,982 positive slots in 0.89s
+PosPage054 1,553,774 positive slots in 0.66s
+PosPage055 1,559,447 positive slots in 0.40s
+PosPage056 1,549,805 positive slots in 0.34s
+PosPage057 1,573,868 positive slots in 0.35s
+PosPage058 1,578,059 positive slots in 0.58s
+PosPage059 1,587,175 positive slots in 0.62s
+PosPage060 1,585,094 positive slots in 0.79s
+PosPage061 1,584,581 positive slots in 0.37s
+PosPage062 1,574,740 positive slots in 0.71s
+PosPage063 1,576,422 positive slots in 0.62s
+PosPage064 1,562,898 positive slots in 0.32s
+PosPage065 1,570,212 positive slots in 0.32s
+PosPage066 1,606,806 positive slots in 0.32s
+PosPage067 1,594,955 positive slots in 0.27s
+PosPage068 1,559,064 positive slots in 0.33s
+PosPage069 1,590,010 positive slots in 0.39s
+PosPage070 1,546,740 positive slots in 0.33s
+PosPage071 1,540,967 positive slots in 0.29s
+PosPage072 1,583,409 positive slots in 0.31s
+PosPage073 1,563,081 positive slots in 0.28s
+PosPage074 1,535,961 positive slots in 0.34s
+PosPage075 1,575,209 positive slots in 0.30s
+PosPage076 1,519,995 positive slots in 0.31s
+PosPage077 1,571,325 positive slots in 0.48s
+PosPage078 1,582,176 positive slots in 0.41s
+PosPage079 1,593,306 positive slots in 0.38s
+PosPage080 1,578,134 positive slots in 0.50s
+PosPage081 1,557,775 positive slots in 0.74s
+PosPage082 1,569,915 positive slots in 0.29s
+PosPage083 1,620,198 positive slots in 0.67s
+PosPage084 1,597,768 positive slots in 0.50s
+PosPage085 1,596,839 positive slots in 0.55s
+PosPage086 1,579,259 positive slots in 0.83s
+PosPage087 1,607,456 positive slots in 0.34s
+PosPage088 306,281 positive slots in 0.27s
+PosPage089 40,573 positive slots in 0.41s
+PosPage090 2,594 positive slots in 0.65s
+PosPage091 3,441 positive slots in 0.27s
+PosPage092 3,754 positive slots in 0.33s
+PosPage093 3,478 positive slots in 0.63s
+PosPage094 5,042 positive slots in 0.21s
+PosPage095 16,556 positive slots in 0.22s
+PosPage096 6,301 positive slots in 0.43s
+PosPage097 5,252 positive slots in 0.35s
+PosPage098 10,230 positive slots in 0.33s
+PosPage099 5,127 positive slots in 0.31s
+PosPage100 11,694 positive slots in 0.34s
+PosPage101 8,168 positive slots in 0.31s
+PosPage102 3,287 positive slots in 0.34s
+PosPage103 2,558 positive slots in 0.30s
+PosPage104 12,280 positive slots in 0.23s
+PosPage105 10,912 positive slots in 0.23s
+PosPage106 8,838 positive slots in 0.30s
+PosPage107 16,849 positive slots in 0.29s
+PosPage108 14,068 positive slots in 0.23s
+PosPage109 13,998 positive slots in 0.22s
+PosPage110 18,955 positive slots in 0.24s
+PosPage111 26,661 positive slots in 0.24s
+PosPage112 12,971 positive slots in 0.22s
+PosPage113 24,272 positive slots in 0.22s
+PosPage114 33,988 positive slots in 0.24s
+PosPage115 40,345 positive slots in 0.22s
+PosPage116 49,998 positive slots in 0.24s
+PosPage117 27,689 positive slots in 0.23s
+PosPage118 95,857 positive slots in 0.81s
+PosPage119 83,143 positive slots in 0.25s
+PosPage120 71,602 positive slots in 0.24s
+PosPage121 78,458 positive slots in 0.36s
+PosPage122 110,291 positive slots in 0.24s
+PosPage123 184,297 positive slots in 0.45s
+PosPage124 4,236 positive slots in 0.54s
+PosPage125 2,468 positive slots in 0.34s
+PosPage126 1,405 positive slots in 0.21s
+PosPage127 765 positive slots in 0.22s
+PosPage128 143 positive slots in 0.30s
+PosPage129 14 positive slots in 0.20s
+Checking PositiveRawDb
+Checking PositiveFastSound
+Checking PositiveSemantics
+Checking every positive slot
+'Overnight.PositiveSlots.positive_tables_pass' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.PositiveSlots.positive_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.PositiveSlots.seed_mutations' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+parent size 0: 0 records, 0 distinct vectors so far
+parent size 1: 0 records, 0 distinct vectors so far
+parent size 2: 0 records, 0 distinct vectors so far
+parent size 3: 0 records, 0 distinct vectors so far
+parent size 4: 0 records, 0 distinct vectors so far
+parent size 5: 0 records, 0 distinct vectors so far
+parent size 6: 12 records, 8 distinct vectors so far
+parent size 7: 343 records, 220 distinct vectors so far
+parent size 8: 13900790 records, 684116 distinct vectors so far
+parent size 9: 107481 records, 688301 distinct vectors so far
+parent size 10: 547 records, 688307 distinct vectors so far
+parent size 11: 5 records, 688307 distinct vectors so far
+parent size 12: 14 records, 688307 distinct vectors so far
+parent size 0: 0 original witness tuples
+parent size 1: 0 original witness tuples
+parent size 2: 0 original witness tuples
+parent size 3: 0 original witness tuples
+parent size 4: 0 original witness tuples
+parent size 5: 0 original witness tuples
+parent size 6: 12 original witness tuples
+parent size 7: 343 original witness tuples
+parent size 8: 13,900,790 original witness tuples
+parent size 9: 107,481 original witness tuples
+parent size 10: 547 original witness tuples
+parent size 11: 5 original witness tuples
+parent size 12: 14 original witness tuples
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+DeadSemantics.lean: proved in 3.3s
+AnchorExample.lean: proved in 1.4s
+'N8Audit.AnchorExample.has_smaller_design' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.AnchorExample.anchor_infeasible' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+DeadTable.lean: proved in 1.6s
+DeadRawScan.lean: proved in 0.6s
+DeadRecordScan.lean: proved in 0.3s
+DeadVectorScan.lean: proved in 0.2s
+DeadVectorBatch.lean: proved in 0.3s
+DeadRecordSound.lean: proved in 1.3s
+DeadVectorSound.lean: proved in 1.2s
+DeadBatchSound.lean: proved in 1.5s
+DeadChunk000.lean: proved in 1.1s
+DeadChunk001.lean: proved in 1.1s
+DeadChunk002.lean: proved in 4.2s
+DeadChunk003.lean: proved in 4.4s
+DeadChunk004.lean: proved in 5.0s
+DeadChunk005.lean: proved in 4.6s
+DeadChunk006.lean: proved in 4.8s
+DeadChunk007.lean: proved in 4.9s
+DeadTableChecked.lean: proved in 35.2s
+DeadChunk008.lean: proved in 9.0s
+DeadChunk009.lean: proved in 4.3s
+DeadChunk010.lean: proved in 4.3s
+DeadChunk011.lean: proved in 4.5s
+DeadChunk012.lean: proved in 6.1s
+DeadChunk013.lean: proved in 5.8s
+DeadChunk014.lean: proved in 4.7s
+DeadChunk015.lean: proved in 7.4s
+DeadChunk017.lean: proved in 4.3s
+DeadChunk016.lean: proved in 8.2s
+DeadChunk018.lean: proved in 4.9s
+DeadChunk019.lean: proved in 5.9s
+DeadChunk020.lean: proved in 6.5s
+DeadChunk021.lean: proved in 6.7s
+DeadChunk022.lean: proved in 4.5s
+DeadChunk023.lean: proved in 4.7s
+DeadChunk024.lean: proved in 4.2s
+DeadChunk025.lean: proved in 6.3s
+DeadChunk026.lean: proved in 4.7s
+DeadChunk027.lean: proved in 5.4s
+DeadChunk028.lean: proved in 5.9s
+DeadChunk029.lean: proved in 4.3s
+DeadChunk030.lean: proved in 4.2s
+DeadChunk032.lean: proved in 6.0s
+DeadChunk031.lean: proved in 7.1s
+DeadChunk033.lean: proved in 4.7s
+DeadChunk034.lean: proved in 5.1s
+DeadChunk036.lean: proved in 4.1s
+DeadChunk035.lean: proved in 5.9s
+DeadChunk037.lean: proved in 2.1s
+DeadChunk038.lean: proved in 1.2s
+DeadChunk039.lean: proved in 1.1s
+DeadChunk040.lean: proved in 1.0s
+CertifiedDeadends.lean: proved in 2.9s
+'N8Audit.DeadArchive.every_record_separates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+PackedMask.lean: proved in 1.8s
+DeadBinding.lean: proved in 3.0s
+DeadRawScan.lean: proved in 0.6s
+DeadRawSound.lean: proved in 3.6s
+EmptyDeathStages.lean: proved in 4.6s
+BindingChunk000.lean: proved in 2.7s
+BindingChunk001.lean: proved in 2.9s
+BindingChunk003.lean: proved in 2.8s
+BindingChunk002.lean: proved in 4.8s
+BindingChunk004.lean: proved in 2.1s
+BindingChunk005.lean: proved in 2.0s
+BindingChunk006.lean: proved in 1.9s
+BindingChunk007.lean: proved in 1.9s
+BindingChunk008.lean: proved in 1.9s
+BindingChunk009.lean: proved in 1.9s
+BindingChunk010.lean: proved in 1.8s
+BindingChunk012.lean: proved in 2.0s
+BindingChunk011.lean: proved in 2.1s
+BindingChunk014.lean: proved in 1.9s
+BindingChunk013.lean: proved in 2.0s
+BindingChunk016.lean: proved in 1.9s
+BindingChunk015.lean: proved in 1.9s
+BindingChunk017.lean: proved in 2.4s
+BindingChunk018.lean: proved in 2.4s
+BindingChunk020.lean: proved in 1.9s
+BindingChunk019.lean: proved in 1.9s
+BindingChunk022.lean: proved in 1.9s
+BindingChunk021.lean: proved in 2.4s
+BindingChunk023.lean: proved in 2.5s
+BindingChunk024.lean: proved in 2.8s
+BindingChunk025.lean: proved in 2.2s
+BindingChunk026.lean: proved in 3.2s
+BindingChunk027.lean: proved in 2.7s
+BindingChunk028.lean: proved in 3.9s
+BindingChunk029.lean: proved in 3.2s
+BindingChunk031.lean: proved in 2.8s
+BindingChunk030.lean: proved in 3.3s
+BindingChunk032.lean: proved in 2.2s
+BindingChunk033.lean: proved in 2.7s
+BindingChunk034.lean: proved in 2.6s
+BindingChunk035.lean: proved in 2.2s
+BindingChunk037.lean: proved in 1.6s
+BindingChunk036.lean: proved in 3.9s
+BindingChunk038.lean: proved in 2.4s
+BindingChunk039.lean: proved in 1.6s
+BindingChunk040.lean: proved in 2.0s
+DeadAtlasRows.lean: proved in 5.3s
+'Overnight.AtlasRows.original_dead_record' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.separatorAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+DeadConsequences.lean: proved in 1.7s
+'Overnight.AtlasRows.archived_deadend_excludes_exact_support' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking PositiveTrace
+'Overnight.PositiveTrace.critical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.PositiveTrace.cone_containment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking PositivePrimal
+'Overnight.PositiveTrace.rational_effectivity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking EntryMeaning
+'Overnight.AtlasRows.Assembly.critical_of_hits' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking IndexAssembly
+'Overnight.AtlasRows.Assembly.rational_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking BindingLogic
+'Overnight.AtlasRows.Binding.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking JobEvidence
+'Overnight.AtlasRows.evidence_of_checks' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking WaveReduction
+'Overnight.AtlasRows.recorded_of_waves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.quotient_of_wave_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking CertifiedEight
+'Overnight.CertifiedEight.cells' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.containment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.CertifiedEight.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+All three public declarations passed the axiom check.

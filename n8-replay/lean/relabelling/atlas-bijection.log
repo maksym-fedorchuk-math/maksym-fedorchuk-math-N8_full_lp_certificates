@@ -1,0 +1,4 @@
+'N8Audit.PartitionRelabel.atlas_inverse_index' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

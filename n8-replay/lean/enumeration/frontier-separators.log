@@ -1,0 +1,5 @@
+'N8Audit.known_design_controls' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.integral_separators_all_frontiers' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

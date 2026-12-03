@@ -1,0 +1,30 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking KeelBalance
+'KeelBalance.balanced_iff_keel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.reroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.qFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.properCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.balanced_iff_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.all_pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.q_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.unique_cotangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.unit_on_four_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KeelMoves
+'KeelBalance.rootShift_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.pairDifference_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.sum_of_moves' depends on axioms: [propext, Quot.sound]
+Checking RationalFeasibility
+'RationalFeasibility.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalFeasibility.rational_conic_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrimalEffectivity
+'Overnight.Cone.boundary_representative_of_containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.N8Geometry.eight_marking_rational_effectivity' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking N8Picard
+'Overnight.N8Geometry.eight_marking_effective_class' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.N8Geometry.rational_strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

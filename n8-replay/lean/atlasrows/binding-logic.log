@@ -1,0 +1,1 @@
+'Overnight.AtlasRows.Binding.strong_F' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

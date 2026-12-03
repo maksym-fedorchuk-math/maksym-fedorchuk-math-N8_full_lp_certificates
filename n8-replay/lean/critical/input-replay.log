@@ -1,0 +1,18 @@
+Matched run geometry hashes, 119 partition indices, 1701 signed rows, 20 pair equations and 148 source hashes.
+Full complementary LP; anchored support; cyclic shortcut and preliminary rank rejection off.
+size  full_LP_calls  critical_witnesses  dead_parents  frontier
+1 3 0 0 3
+2 14 0 0 14
+3 98 5 0 93
+4 842 7 0 835
+5 9133 12 0 9121
+6 109715 55 0 109660
+7 1297834 225 12 1297444
+8 13982998 733 343 13973757
+9 130677650 2839 13900790 109166
+10 127799 41 107481 790
+11 271 9 547 74
+12 15 1 5 14
+13 2 2 14 0
+Totals: 146206374 recorded covered calls, 3929 exact critical witnesses, 14009192 recorded dead parents, 15500971 frontier entries.
+2d305c5404e78396b1ae12db859bb4be8a69827598b2972cf3978b277a86187c  critical-witnesses.json

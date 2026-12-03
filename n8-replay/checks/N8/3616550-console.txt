@@ -1,0 +1,30 @@
+cpu-bind=MASK - c002, task  0  0 [244843]: mask 0x880 set
+RUN START 2026-12-03T00:56:29Z | job=3616550 | ranks=250 | output=/projects/fconj/anton_runs/N8_anchored_full-complementary-lp_3608536
+2026-12-03T00:56:53Z Frontier PBD size 1: complete; new batches=1; wall=0.041s; checked=3/3
+2026-12-03T00:56:53Z FRONTIER PBD size 1: checked=3; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:53Z Frontier PBD size 2: complete; new batches=1; wall=0.042s; checked=14/14
+2026-12-03T00:56:53Z FRONTIER PBD size 2: checked=14; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:53Z Frontier PBD size 3: complete; new batches=1; wall=0.041s; checked=93/93
+2026-12-03T00:56:53Z FRONTIER PBD size 3: checked=93; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:53Z Frontier PBD size 4: complete; new batches=1; wall=0.041s; checked=835/835
+2026-12-03T00:56:53Z FRONTIER PBD size 4: checked=835; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:53Z Frontier PBD size 5: complete; new batches=2; wall=0.042s; checked=9,121/9,121
+2026-12-03T00:56:53Z FRONTIER PBD size 5: checked=9,121; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:54Z Frontier PBD size 6: complete; new batches=14; wall=0.232s; checked=109,660/109,660
+2026-12-03T00:56:54Z FRONTIER PBD size 6: checked=109,660; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:54Z Frontier PBD size 7: complete; new batches=159; wall=0.633s; checked=1,297,444/1,297,444
+2026-12-03T00:56:54Z FRONTIER PBD size 7: checked=1,297,444; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 8: complete; new batches=1706; wall=1.060s; checked=13,973,757/13,973,757
+2026-12-03T00:56:56Z FRONTIER PBD size 8: checked=13,973,757; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 9: complete; new batches=14; wall=0.371s; checked=109,166/109,166
+2026-12-03T00:56:56Z FRONTIER PBD size 9: checked=109,166; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 10: complete; new batches=1; wall=0.128s; checked=790/790
+2026-12-03T00:56:56Z FRONTIER PBD size 10: checked=790; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 11: complete; new batches=1; wall=0.081s; checked=74/74
+2026-12-03T00:56:56Z FRONTIER PBD size 11: checked=74; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 12: complete; new batches=1; wall=0.061s; checked=14/14
+2026-12-03T00:56:56Z FRONTIER PBD size 12: checked=14; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z Frontier PBD size 13: complete; new batches=0; wall=0.000s; checked=0/0
+2026-12-03T00:56:56Z FRONTIER PBD size 13: checked=0; with_PBD=0; full_support=0; proper_subset_only=0
+2026-12-03T00:56:56Z FRONTIER PBD AUDIT COMPLETE: sizes=1..13; checked=15,500,971; with_PBD=0; reports=/projects/fconj/anton_runs/N8_anchored_full-complementary-lp_3608536/frontier-pbd
+RUN END 2026-12-03T00:56:57Z | exit=0 | output=/projects/fconj/anton_runs/N8_anchored_full-complementary-lp_3608536

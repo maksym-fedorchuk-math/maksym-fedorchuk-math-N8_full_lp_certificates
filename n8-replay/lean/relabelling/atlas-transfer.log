@@ -1,0 +1,5 @@
+'N8Audit.PartitionRelabel.atlas_represented' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.atlas_critical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

@@ -1,0 +1,4 @@
+'Overnight.AtlasRows.Assembly.rational_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

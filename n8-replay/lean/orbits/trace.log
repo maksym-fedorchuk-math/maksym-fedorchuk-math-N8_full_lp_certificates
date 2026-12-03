@@ -1,0 +1,5 @@
+'Overnight.TraceAssembly.assemble' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.TraceAssembly.containment_from_archive_masks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

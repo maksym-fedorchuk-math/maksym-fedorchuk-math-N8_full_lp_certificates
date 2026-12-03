@@ -1,0 +1,17 @@
+'N8Audit.PartitionRelabel.raw_orbit_iff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.PartitionRelabel.raw_atlas_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.atlas_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.represented_of_raw_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'N8Audit.PartitionRelabel.raw_atlas_design_and_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

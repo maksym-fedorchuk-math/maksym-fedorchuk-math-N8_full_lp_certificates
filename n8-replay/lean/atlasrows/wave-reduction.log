@@ -1,0 +1,5 @@
+'Overnight.AtlasRows.recorded_of_waves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.quotient_of_wave_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

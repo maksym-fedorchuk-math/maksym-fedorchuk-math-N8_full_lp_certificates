@@ -1,0 +1,5 @@
+'KeelBalance.EffectiveBoundary.flow_eq_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.effective_iff_graph_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KeelBalance.EffectiveBoundary.rooted_effective_iff_graph_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,295 @@
+{
+  "z_sha256": "71c17c6f21509f7c1553bdbdec1a949fad1074b1d8dcd38134b6e6b64cbb4e0d",
+  "sign_sha256": "7c7ef17eb83fb07e7fc3c6a598a2a86e416a04e0b99edd598712a3acdb13b24a",
+  "rows": 14009192,
+  "dictionary": 688307,
+  "chunks": [
+    {
+      "module": "DeadChunk000",
+      "rows": 12,
+      "size": 6,
+      "first": 0,
+      "sha256": "82fe865aa8d7275ba11a8b62741d65d834a2d01ad98839de08940746e7e1e5a4"
+    },
+    {
+      "module": "DeadChunk001",
+      "rows": 343,
+      "size": 7,
+      "first": 0,
+      "sha256": "3f1c2acc44792f53484deefc2cd1512b70d09f6841bf35b11ba8c3b60a2ac91b"
+    },
+    {
+      "module": "DeadChunk002",
+      "rows": 400000,
+      "size": 8,
+      "first": 0,
+      "sha256": "254f3595f3c3548f7ec52f738bae5a3c7575cf9668efdf92bea827d3297cdb48"
+    },
+    {
+      "module": "DeadChunk003",
+      "rows": 400000,
+      "size": 8,
+      "first": 400000,
+      "sha256": "5dc9da39081925934b90b479efc847eb923bdcc5e46cc2b0d5c80371c62a9513"
+    },
+    {
+      "module": "DeadChunk004",
+      "rows": 400000,
+      "size": 8,
+      "first": 800000,
+      "sha256": "5b4f729d21c88a5809cd7e898891524fd8e69a10bc23953e236527f997ed3a60"
+    },
+    {
+      "module": "DeadChunk005",
+      "rows": 400000,
+      "size": 8,
+      "first": 1200000,
+      "sha256": "fe98d41551022b1bb3383671cb2e2e0d8c06499eec80dd6653e40613ff74398f"
+    },
+    {
+      "module": "DeadChunk006",
+      "rows": 400000,
+      "size": 8,
+      "first": 1600000,
+      "sha256": "44a9bda17bd5100b4bfd27b9112a6f32841fdd27f255a47885d9b599a0667ac1"
+    },
+    {
+      "module": "DeadChunk007",
+      "rows": 400000,
+      "size": 8,
+      "first": 2000000,
+      "sha256": "705b39f7008af61d4af6a9c872af992f21a447864efab04560113b3279daf4ed"
+    },
+    {
+      "module": "DeadChunk008",
+      "rows": 400000,
+      "size": 8,
+      "first": 2400000,
+      "sha256": "18aaf7f8f7a1cafa9e2b32ee0602d9cd331777653d6aad447db1355a7c120d5e"
+    },
+    {
+      "module": "DeadChunk009",
+      "rows": 400000,
+      "size": 8,
+      "first": 2800000,
+      "sha256": "d5ac245db62d2b41ffe4bc6a6f6b3b00bc357da65e8d3cb3eb20835da7435fe0"
+    },
+    {
+      "module": "DeadChunk010",
+      "rows": 400000,
+      "size": 8,
+      "first": 3200000,
+      "sha256": "3607e46e00fc99a6f8d5fc3d36009bafab0c0e7c7dd517b8040e704c1ae7d700"
+    },
+    {
+      "module": "DeadChunk011",
+      "rows": 400000,
+      "size": 8,
+      "first": 3600000,
+      "sha256": "b053d6b8e7e97f95e894178634165414c3f88164ed371bffad3f5cf7f8dbcc25"
+    },
+    {
+      "module": "DeadChunk012",
+      "rows": 400000,
+      "size": 8,
+      "first": 4000000,
+      "sha256": "1cae1783f78a4900b881fcbfbf98bc0f99b280068fb0b06c4c428e1e2707d135"
+    },
+    {
+      "module": "DeadChunk013",
+      "rows": 400000,
+      "size": 8,
+      "first": 4400000,
+      "sha256": "1ece39997a90cdd770f17f5186962ff39ef92da6eb9c657be0e04fac04c333bd"
+    },
+    {
+      "module": "DeadChunk014",
+      "rows": 400000,
+      "size": 8,
+      "first": 4800000,
+      "sha256": "0c86d788b183eef801d1435dacba036aa4bc8c0aaa84c0c1626fc63a980e7450"
+    },
+    {
+      "module": "DeadChunk015",
+      "rows": 400000,
+      "size": 8,
+      "first": 5200000,
+      "sha256": "d56b784fde164748891621d16bff6144c2a28e17c2a6911f15f380a0a7c59e78"
+    },
+    {
+      "module": "DeadChunk016",
+      "rows": 400000,
+      "size": 8,
+      "first": 5600000,
+      "sha256": "6616d4cece29be087204625bd0a2ab2bdb77c652a7a92ba1c012ec11e5c9daf0"
+    },
+    {
+      "module": "DeadChunk017",
+      "rows": 400000,
+      "size": 8,
+      "first": 6000000,
+      "sha256": "609422f73c4d22d3af860cab5a2d289a278f364833b9c9809b2e2cb3bbc04dc7"
+    },
+    {
+      "module": "DeadChunk018",
+      "rows": 400000,
+      "size": 8,
+      "first": 6400000,
+      "sha256": "571bcf9bbc0ecf7fb569400dcc653532112f085b2ffaa592171c65e3f37d11b6"
+    },
+    {
+      "module": "DeadChunk019",
+      "rows": 400000,
+      "size": 8,
+      "first": 6800000,
+      "sha256": "8b69ed137150b0db504cc3cf1150aadecd341acf73e51e72e5ac5d51d9598ae8"
+    },
+    {
+      "module": "DeadChunk020",
+      "rows": 400000,
+      "size": 8,
+      "first": 7200000,
+      "sha256": "5e5379fb473820ba0335d525f0d9a0afae87f784afc2a9b21ea69a5eedb87c19"
+    },
+    {
+      "module": "DeadChunk021",
+      "rows": 400000,
+      "size": 8,
+      "first": 7600000,
+      "sha256": "8a8c318be6b92c6673ea16141251e152cfa8ccd7b00deb2a000d85c5c54aadd7"
+    },
+    {
+      "module": "DeadChunk022",
+      "rows": 400000,
+      "size": 8,
+      "first": 8000000,
+      "sha256": "313b86aa2d1f539dbd745f3c5267f194391b0cdc19a66e1bccb30eb73e0156f9"
+    },
+    {
+      "module": "DeadChunk023",
+      "rows": 400000,
+      "size": 8,
+      "first": 8400000,
+      "sha256": "485fa4878a0770c8a2475d94fff2300c0cf48ceaa5a9a2dc079e6c249eb3e380"
+    },
+    {
+      "module": "DeadChunk024",
+      "rows": 400000,
+      "size": 8,
+      "first": 8800000,
+      "sha256": "fc58d2ab4eefe6d41f5a2095dbc16bf5c5a6475ff637f891c5400c38e0a41b13"
+    },
+    {
+      "module": "DeadChunk025",
+      "rows": 400000,
+      "size": 8,
+      "first": 9200000,
+      "sha256": "45d93e8903e9ca489b01137748c74ef4da9de082a51308f58865ac2833791cda"
+    },
+    {
+      "module": "DeadChunk026",
+      "rows": 400000,
+      "size": 8,
+      "first": 9600000,
+      "sha256": "77a327c0ddfa09bc6e73c295598966d1a175303982a98835e218f1fa5514250c"
+    },
+    {
+      "module": "DeadChunk027",
+      "rows": 400000,
+      "size": 8,
+      "first": 10000000,
+      "sha256": "74fc03f8881a075a597fb64fdf731c23f0505c1696d7caf7a6c00bf4e3fe1e5e"
+    },
+    {
+      "module": "DeadChunk028",
+      "rows": 400000,
+      "size": 8,
+      "first": 10400000,
+      "sha256": "2bfadfc56a5dfe984e0fe92d66d07d051b4360cb883c02938d54a6688749fa44"
+    },
+    {
+      "module": "DeadChunk029",
+      "rows": 400000,
+      "size": 8,
+      "first": 10800000,
+      "sha256": "d770019734a8a1abafba5e048a2a099bd6f2c324796639b5377519bc996ebd96"
+    },
+    {
+      "module": "DeadChunk030",
+      "rows": 400000,
+      "size": 8,
+      "first": 11200000,
+      "sha256": "a48e11a489f56cc9fe92db709c349b87870d531e3c9c0abf26a1ef38f42147c9"
+    },
+    {
+      "module": "DeadChunk031",
+      "rows": 400000,
+      "size": 8,
+      "first": 11600000,
+      "sha256": "6bea5365a77b461d6148b1fe78dcb618c64f5ce1d0cd8fe964112fdce15f62c4"
+    },
+    {
+      "module": "DeadChunk032",
+      "rows": 400000,
+      "size": 8,
+      "first": 12000000,
+      "sha256": "e9007e1843eb4c9b02f5b17669d9daa079f467c8e7083523bbaeaeb17ded98c2"
+    },
+    {
+      "module": "DeadChunk033",
+      "rows": 400000,
+      "size": 8,
+      "first": 12400000,
+      "sha256": "470c32b09cdc727230300baaaf878495d290cd35a265a1e2555246cdf563ef23"
+    },
+    {
+      "module": "DeadChunk034",
+      "rows": 400000,
+      "size": 8,
+      "first": 12800000,
+      "sha256": "6afc6f054124b419290c29a71e8559b6d9b39559a1fbf30fb50d47106eb02aff"
+    },
+    {
+      "module": "DeadChunk035",
+      "rows": 400000,
+      "size": 8,
+      "first": 13200000,
+      "sha256": "294772bff5149b4dffd17786100d4b92c6d376144c2ea5fa4c70db931e20aae8"
+    },
+    {
+      "module": "DeadChunk036",
+      "rows": 300790,
+      "size": 8,
+      "first": 13600000,
+      "sha256": "e0c7ebeaae1452ac4c750b601b646e5ea0117b23bc469fe257a1044a277a9638"
+    },
+    {
+      "module": "DeadChunk037",
+      "rows": 107481,
+      "size": 9,
+      "first": 0,
+      "sha256": "fafbd6e0001af46252b1181f96a0debc386626f51c3e7ca031fc8323c7cd0461"
+    },
+    {
+      "module": "DeadChunk038",
+      "rows": 547,
+      "size": 10,
+      "first": 0,
+      "sha256": "4b52712f4e299e67fc154da3bc8d8c59563c5c2876ad56f334e13306d9fa9eb7"
+    },
+    {
+      "module": "DeadChunk039",
+      "rows": 5,
+      "size": 11,
+      "first": 0,
+      "sha256": "d58b087d97a0683fc5f8cf92475690ea6af7f730fe98143915b43821fa095943"
+    },
+    {
+      "module": "DeadChunk040",
+      "rows": 14,
+      "size": 12,
+      "first": 0,
+      "sha256": "2d470b097f99e5883a8b26250db61df8313106fb96c53a49170d20f195e26170"
+    }
+  ]
+}

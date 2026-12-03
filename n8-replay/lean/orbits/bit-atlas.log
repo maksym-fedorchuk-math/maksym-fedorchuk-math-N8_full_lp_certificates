@@ -1,0 +1,7 @@
+'Overnight.BitAtlasLogic.active_iff_death_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.BitAtlasLogic.active_iff_final_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.BitAtlasLogic.saved_critical_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.BitAtlasLogic.byte_comparison' depends on axioms: [propext]
+'Overnight.BitAtlasLogic.interprets_of_pointed_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.BitAtlasLogic.pointed_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.BitAtlasLogic.checkedMasks_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

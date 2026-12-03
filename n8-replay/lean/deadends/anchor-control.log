@@ -1,0 +1,2 @@
+'N8Audit.AnchorExample.has_smaller_design' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.AnchorExample.anchor_infeasible' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

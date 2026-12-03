@@ -1,0 +1,71 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+checked FrontierSemantics.lean
+'N8Audit.mass_pos' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.effective_covers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.separator_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked ArchivedCells.lean
+'N8Audit.accepted_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.stage_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked FrontierChunk000.lean
+checked FrontierChunk001.lean
+checked FrontierChunk002.lean
+checked FrontierChunk003.lean
+checked FrontierChunk004.lean
+checked FrontierChunk005.lean
+checked FrontierChunk006.lean
+checked FrontierChunk007.lean
+checked FrontierChunk008.lean
+checked FrontierChunk009.lean
+checked FrontierChunk010.lean
+checked FrontierChunk011.lean
+checked FrontierChunk012.lean
+checked FrontierChunk013.lean
+checked FrontierChunk014.lean
+checked FrontierChunk015.lean
+checked FrontierChunk016.lean
+checked FrontierChunk017.lean
+checked FrontierChunk018.lean
+checked FrontierChunk019.lean
+checked FrontierChunk020.lean
+checked FrontierChunk021.lean
+checked FrontierChunk022.lean
+checked FrontierChunk023.lean
+checked FrontierChunk024.lean
+checked FrontierChunk025.lean
+checked FrontierChunk026.lean
+checked FrontierChunk027.lean
+checked FrontierChunk028.lean
+checked FrontierChunk029.lean
+checked FrontierChunk030.lean
+checked FrontierChunk031.lean
+checked FrontierChunk032.lean
+checked FrontierChunk033.lean
+checked FrontierChunk034.lean
+checked FrontierChunk035.lean
+checked FrontierChunk036.lean
+checked FrontierChunk037.lean
+checked FrontierChunk038.lean
+checked FrontierChunk039.lean
+checked FrontierChunk040.lean
+checked FrontierChunk041.lean
+checked FrontierChunk042.lean
+checked FrontierChunk043.lean
+checked FrontierChunk044.lean
+checked FrontierChunk045.lean
+checked FrontierChunk046.lean
+checked FrontierChunk047.lean
+checked FrontierChunk048.lean
+checked FrontierChunk049.lean
+checked CertifiedFrontiers.lean
+'N8Audit.no_design_on_archived_frontiers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked RealWaves.lean
+'N8Audit.sepOn_of_job_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.anchor_separator_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Audit.cells_critical_or_empty' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+checked FrontierSeparators.lean
+'N8Audit.known_design_controls' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.integral_separators_all_frontiers' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

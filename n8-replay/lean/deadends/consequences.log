@@ -1,0 +1,4 @@
+'Overnight.AtlasRows.archived_deadend_excludes_exact_support' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

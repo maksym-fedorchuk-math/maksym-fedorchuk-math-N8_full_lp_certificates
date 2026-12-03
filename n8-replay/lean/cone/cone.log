@@ -1,0 +1,33 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking FiniteOpt
+'Overnight.Polyhedron.farkas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Polyhedron.finite_lp_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Counterexample
+'Overnight.Cone.noncritical_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.containment_of_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExtremeRay
+'Overnight.Cone.multiple_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.counterexample_extremal_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Alternatives
+'Overnight.Cone.critical_iff_no_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Separator
+'Overnight.Cone.separator_of_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PaperStep
+'Overnight.Cone.four_branches_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.normalized_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.complementary_iff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalizedSlice
+'Overnight.Cone.slice_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.extremal_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overnight.Cone.manuscript_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking N8Geometry
+'Overnight.N8Geometry.order_exhausts' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Overnight.N8Geometry.contains_of_critical' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+Checking N8Conclusion
+'Overnight.N8Geometry.eight_marking_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

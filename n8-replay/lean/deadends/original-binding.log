@@ -1,0 +1,59 @@
+PackedMask.lean: proved in 9.4s
+DeadBinding.lean: proved in 7.9s
+DeadRawScan.lean: proved in 1.4s
+DeadRawSound.lean: proved in 9.3s
+EmptyDeathStages.lean: proved in 14.5s
+BindingChunk000.lean: proved in 6.3s
+BindingChunk001.lean: proved in 9.4s
+BindingChunk002.lean: proved in 8.0s
+BindingChunk003.lean: proved in 7.5s
+BindingChunk004.lean: proved in 4.2s
+BindingChunk005.lean: proved in 3.8s
+BindingChunk006.lean: proved in 3.8s
+BindingChunk007.lean: proved in 11.4s
+BindingChunk008.lean: proved in 12.2s
+BindingChunk009.lean: proved in 10.6s
+BindingChunk010.lean: proved in 12.9s
+BindingChunk011.lean: proved in 9.9s
+BindingChunk012.lean: proved in 10.1s
+BindingChunk013.lean: proved in 11.5s
+BindingChunk014.lean: proved in 11.9s
+BindingChunk015.lean: proved in 10.8s
+BindingChunk016.lean: proved in 8.0s
+BindingChunk017.lean: proved in 12.5s
+BindingChunk018.lean: proved in 9.0s
+BindingChunk019.lean: proved in 6.9s
+BindingChunk020.lean: proved in 8.5s
+BindingChunk021.lean: proved in 9.3s
+BindingChunk022.lean: proved in 8.5s
+BindingChunk023.lean: proved in 7.8s
+BindingChunk024.lean: proved in 8.6s
+BindingChunk025.lean: proved in 8.5s
+BindingChunk026.lean: proved in 6.1s
+BindingChunk027.lean: proved in 5.0s
+BindingChunk028.lean: proved in 8.5s
+BindingChunk029.lean: proved in 10.3s
+BindingChunk030.lean: proved in 11.0s
+BindingChunk031.lean: proved in 7.6s
+BindingChunk032.lean: proved in 10.2s
+BindingChunk033.lean: proved in 9.5s
+BindingChunk034.lean: proved in 8.8s
+BindingChunk035.lean: proved in 7.4s
+BindingChunk036.lean: proved in 4.4s
+BindingChunk037.lean: proved in 3.4s
+BindingChunk038.lean: proved in 4.9s
+BindingChunk039.lean: proved in 2.9s
+BindingChunk040.lean: proved in 2.9s
+The initial concurrent link reached the final module before the vector-table proof completed. The final link was retried after the numerical proof became available.
+Thu Dec  3 05:01:54 UTC 2026
+'N8Audit.DeadArchive.every_record_separates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Overnight.AtlasRows.original_dead_record' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.separatorAt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'N8Audit.DeadArchive.separates_relabelled' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Overnight.AtlasRows.archived_deadend_excludes_exact_support' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

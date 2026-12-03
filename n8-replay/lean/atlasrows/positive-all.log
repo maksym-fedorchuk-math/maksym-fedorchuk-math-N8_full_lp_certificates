@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+0000000000021750 T initialize_SlotRuntime
+0000000000021500 T l_Overnight_PositiveSlots_Fast_span
+000000000004e500 T initialize_OrbitHints
+'Overnight.PositiveSlots.positive_tables_pass' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+real	2m6.177s
+user	1m14.582s
+sys	0m3.701s
+'Overnight.PositiveSlots.positive_sound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
