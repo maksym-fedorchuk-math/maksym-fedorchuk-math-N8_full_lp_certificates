@@ -1,0 +1,90 @@
+import Audit
+import Lean.Util.CollectAxioms
+
+open Lean Elab Command
+
+/- Reject any proof with dependencies outside the standard Lean foundations. -/
+run_cmd do
+  let allowed : List Name := [`propext, `Classical.choice, `Quot.sound]
+  let theorems : List Name := [
+    ``Audit.balanced_column,
+    ``Audit.construction_congr,
+    ``Audit.construction_periodic,
+    ``Audit.critical_rescale,
+    ``Audit.crt_subset_support,
+    ``Audit.cyclic_extension,
+    ``Audit.design_pair_balance,
+    ``Audit.disjoint_add,
+    ``Audit.disjoint_lift,
+    ``Audit.eight_input_counts,
+    ``Audit.example_CRT,
+    ``Audit.example_boundary,
+    ``Audit.example_zero,
+    ``Audit.finite_perturbation,
+    ``Audit.genus_arithmetic,
+    ``Audit.keel_cut,
+    ``Audit.lift_finite_tests,
+    ``Audit.lift_on_zero,
+    ``Audit.lifted_at_subset,
+    ``Audit.lifted_even,
+    ``Audit.main_perturbation,
+    ``Audit.noncritical_generator,
+    ``Audit.pairing_linear,
+    ``Audit.split_cut,
+    ``Audit.split_singleton,
+    ``Audit.split_weighted_cut,
+    ``Audit.standard_even,
+    ``Audit.standard_formula,
+    ``Audit.standard_nonneg,
+    ``Audit.standard_reduce,
+    ``Audit.standard_residues,
+    ``Audit.strict_partition_cutoff,
+    ``Audit.strict_sum_bound,
+    ``Audit.supertotal_disjoint,
+    ``Audit.supertotal_even,
+    ``Audit.supertotal_nonneg,
+    ``Audit.supertotal_pairing,
+    ``Audit.supertotal_support,
+    ``Audit.supertotal_zero,
+    ``Audit.support_criterion,
+    ``Audit.total_congr,
+    ``Audit.total_even,
+    ``Audit.total_nonneg,
+    ``Audit.total_pairing,
+    ``Audit.total_positive,
+    ``Audit.total_zero_iff,
+    ``Audit.two_columns_miss,
+    ``Audit.unsplit_cut,
+    ``Audit.zero_argument,
+    ``Audit.zero_fourth,
+    ``Audit.Attaching.weights,
+    ``Audit.Attaching.pullback_pairings,
+    ``Audit.Attaching.symmetric_extension,
+    ``Audit.Ascent.midpoint,
+    ``Audit.Ascent.split_preserves,
+    ``Audit.Partitions.merge_induction,
+    ``Audit.Partitions.strict_card_cutoff,
+    ``Audit.Partitions.bounded_partition_ascent,
+    ``Audit.Partitions.strict_reduction,
+    ``Audit.Partitions.through_44,
+    ``Audit.Bridge.attaching_theorem,
+    ``Audit.Bridge.symmetric_iff_general,
+    ``Audit.GKM.unpointed_invariant_iff,
+    ``Audit.GKM.corollary_1_2,
+    ``Audit.GKM.unpointed_through_44,
+    ``Audit.GraphTails.cross_pack,
+    ``Audit.GraphTails.splitGraph_cut,
+    ``Audit.GraphTails.ascent,
+    ``Audit.TailCorollaries.exists_indexed,
+    ``Audit.TailCorollaries.tail_ascent,
+    ``Audit.TailCorollaries.strict_attaching_tails,
+    ``Audit.TailCorollaries.strong_to_symmetric,
+    ``Audit.TailCorollaries.symmetric_through_44,
+    ``Audit.TailCorollaries.corollary_1_5]
+  for n in theorems do
+    let used ← Lean.collectAxioms n
+    for ax in used do
+      unless allowed.contains ax do
+        throwError "Unexpected axiom {ax} in {n}"
+    logInfo m!"{n}  {used}"
+  logInfo m!"Checked {theorems.length} named theorems."

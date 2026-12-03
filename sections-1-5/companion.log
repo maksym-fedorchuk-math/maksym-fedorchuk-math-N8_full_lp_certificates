@@ -1,0 +1,13 @@
+'Audit.KeelTails.theorem_1_4_from_keel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.KeelTails.graphFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.KeelTails.corollary_1_5_from_keel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.GeometricEight.strong_at_eight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Audit.GeometricEight.corollary_from_eight' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Audit.PaperConclusion.strong_eight_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'Audit.PaperConclusion.corollary_1_5' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

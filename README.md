@@ -6,6 +6,10 @@ Start a fresh run to switch the support or criticality predicate. The launcher d
 
 The full-LP run with strong dead ends (job 3608536) and the frontier check (job 3616550) are deposited with the Lean proof. The replay checks 15,500,971 nonempty frontier representatives and proves that every F-nef rational class in the eight-marking Keel presentation has an effective boundary representative. [Replay instructions and certificates](n8-replay/README.md) · [Versioned job data](https://github.com/maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates/tree/52a8c90e398dcba5e0ec19edeb167e81a9e513a5)
 
+## Conditional Lean certification of Sections 1–5
+
+The companion project proves the attaching-weight construction, graph ascent and strict-partition bound. Its geometric deductions take the Picard presentation, attaching formulas and positivity results as explicit inputs. The final proof imports the certified eight-point theorem to derive Corollary 1.5 through genus 44. [Assumptions and build instructions](sections-1-5/README.md) · [Final Lean statements](sections-1-5/PaperConclusion.lean)
+
 ## Acknowledgment
 
 The enumeration code in this repository is based on Anton Mellit's original April 2024 code.
